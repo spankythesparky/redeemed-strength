@@ -492,6 +492,15 @@
   .event .btn-pink:hover .arr{transform:translateX(4px)}
   .event .spots{font-size:.9rem;color:#F7A8D0;font-weight:600}
   .event .alllevels{margin-top:1.4em;font-size:.84rem;color:rgba(255,255,255,.6);letter-spacing:.04em}
+  .event-cause{justify-self:center;max-width:330px;width:100%;text-align:center;
+    background:linear-gradient(155deg,#EC6EAD,#C0497E 55%,#7A2F56);border-radius:22px;
+    padding:40px 30px;box-shadow:0 40px 80px -28px rgba(0,0,0,.7);border:1px solid rgba(255,255,255,.12)}
+  .event-cause .cause-badge{display:inline-block;background:rgba(255,255,255,.2);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 13px;border-radius:999px;margin-bottom:18px}
+  .event-cause .cause-icon{display:block;font-size:3.4rem;line-height:1;margin-bottom:10px}
+  .event-cause h3{font-family:var(--f-display);font-weight:500;font-size:1.7rem;color:#fff;margin-bottom:.3em}
+  .event-cause p{color:rgba(255,255,255,.92);font-size:1rem;line-height:1.5;margin-bottom:1.1em}
+  .event-cause p b{color:#fff;font-weight:700}
+  .event-cause .cause-benefit{display:block;font-size:.82rem;color:rgba(255,255,255,.82);letter-spacing:.03em;border-top:1px solid rgba(255,255,255,.22);padding-top:15px}
   /* ---------- Footer ---------- */
   footer{background:var(--ink);color:#E7E3D6;padding:64px 0 36px}
   .foot-top{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;flex-wrap:wrap;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1)}
@@ -532,6 +541,7 @@
     .event-meta{justify-content:center;text-align:left}
     .event-cta{justify-content:center}
     .event-flyer{order:-1;max-width:300px}
+    .event-cause{order:-1;max-width:320px}
     .challenge-inner{grid-template-columns:1fr;gap:34px;text-align:center}
     .challenge-copy .eyebrow{justify-content:center}
     .challenge-points{max-width:340px;margin-left:auto;margin-right:auto;text-align:left}
